@@ -1,0 +1,261 @@
+.configurador {
+  display: flex;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  flex: 1;
+}
+
+.card h2 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.5em;
+}
+
+.addons-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.addon-btn {
+  padding: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  font-size: 0.95em;
+  font-weight: 500;
+  color: #666;
+}
+
+.addon-btn:hover {
+  border-color: #667eea;
+  background: #f5f5ff;
+  transform: translateY(-2px);
+}
+
+.addon-btn.activo {
+  border-color: #667eea;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.addon-icon {
+  color: currentColor;
+  stroke-width: 1.5;
+}
+
+.addon-nombre {
+  font-size: 0.85em;
+}
+
+.acciones {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.btn-construir,
+.btn-limpiar {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-construir {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  flex: 1;
+}
+
+.btn-construir:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-construir:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-limpiar {
+  background: #f0f0f0;
+  color: #333;
+  border: 2px solid #e0e0e0;
+}
+
+.btn-limpiar:hover {
+  background: #e0e0e0;
+}
+
+.error-message {
+  background: #ffebee;
+  color: #c62828;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.error-icon {
+  flex-shrink: 0;
+  color: #c62828;
+}
+
+.resultado {
+  background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+  border-left: 4px solid #667eea;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.resultado h3 {
+  color: #333;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.descripcion {
+  text-align: center;
+}
+
+.bebida-nombre {
+  font-size: 1.2em;
+  color: #667eea;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.bebida-costo {
+  font-size: 1.1em;
+  color: #333;
+}
+
+.precios {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  flex: 0 0 280px;
+  height: fit-content;
+}
+
+.precios h3 {
+  color: #333;
+  margin: 0 0 20px 0;
+  font-size: 1.2em;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.inline-icon {
+  color: #667eea;
+}
+
+.precio-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  margin: 8px 0;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-left: 3px solid #667eea;
+  font-size: 0.95em;
+}
+
+.precio-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.precio-icon {
+  color: #667eea;
+  stroke-width: 1.5;
+  flex-shrink: 0;
+}
+
+.precio-item.base {
+  background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+  border-left-color: #667eea;
+  font-weight: 600;
+  margin-bottom: 15px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.precio-item.base .precio-icon {
+  color: #764ba2;
+}
+
+.precio-nombre {
+  color: #333;
+  font-weight: 500;
+}
+
+.precio-valor {
+  color: #667eea;
+  font-weight: 600;
+  font-size: 1.05em;
+  flex-shrink: 0;
+}
+
+.precio-item.base .precio-valor {
+  color: #764ba2;
+}
+
+.precio-titulo {
+  color: #999;
+  font-size: 0.85em;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .configurador {
+    flex-direction: column;
+  }
+
+  .precios {
+    flex: 1;
+    height: auto;
+  }
+
+  .addons-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
